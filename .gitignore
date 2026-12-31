@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+*.local
+.vscode/
+.idea/
+
+# TypeScript incremental build output
+*.tsbuildinfo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local modernization runtime data
+.github/modernize/.runtime/
